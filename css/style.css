@@ -1,0 +1,134 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #1f1c2c, #302b63, #24243e);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+
+/* Search Box */
+.user-form {
+    width: 100%;
+    max-width: 420px;
+    margin-bottom: 2rem;
+}
+
+.user-form input {
+    width: 100%;
+    padding: 1rem 1.2rem;
+    border-radius: 14px;
+    border: none;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(10px);
+    color: #fff;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.user-form input::placeholder {
+    color: #ddd;
+}
+
+.user-form input:focus {
+    outline: none;
+    background: rgba(255, 255, 255, 0.18);
+    box-shadow: 0 0 0 2px #7f7cff;
+}
+
+/* Card */
+.card {
+    max-width: 780px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(14px);
+    border-radius: 24px;
+    padding: 2.5rem;
+    display: flex;
+    gap: 2rem;
+    animation: fadeUp 0.6s ease;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Avatar */
+.avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 6px solid rgba(255,255,255,0.25);
+}
+
+/* User Info */
+.user-info h2 {
+    margin: 0;
+    font-weight: 600;
+}
+
+.user-info p {
+    opacity: 0.9;
+    margin: 0.5rem 0 1rem;
+}
+
+.user-info ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.user-info ul li {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+/* Repos */
+.repo {
+    display: inline-block;
+    text-decoration: none;
+    color: #fff;
+    background: linear-gradient(135deg, #6a5af9, #8f8bff);
+    padding: 0.35rem 0.7rem;
+    border-radius: 8px;
+    font-size: 0.75rem;
+    margin: 0.25rem;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.repo:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .card {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+
+    .user-info ul {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
